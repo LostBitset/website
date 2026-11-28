@@ -10,8 +10,7 @@
             "name": "Low-Cost Semiconductor Fabrication",
             "imageUrl": "/hvsystem.jpg",
             "desc": "loreum ipsum dolor sit amet",
-            "tags": ["research", "physics", "mat sci"],
-            "link": "https://semiworks.work"
+            "tags": ["research", "physics", "mat sci"]
         },
         {
             "name": "Hyperpolarized MRI (DAAD RISE Internship)",
